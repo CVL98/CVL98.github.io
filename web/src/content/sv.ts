@@ -47,6 +47,7 @@ export const sv: Content = {
     role: 'Systemutvecklare .NET',
     tagline:
       'Nyutexaminerad systemutvecklare som söker sin första tjänst inom programmering, gärna i Stockholmsområdet.',
+    photoAlt: 'Porträtt av Carl-Victor Lidholm',
   },
 
   about: {

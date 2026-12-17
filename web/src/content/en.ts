@@ -47,6 +47,7 @@ export const en: Content = {
     role: '.NET Developer',
     tagline:
       'Newly graduated developer looking for my first position in programming, preferably in the Stockholm area.',
+    photoAlt: 'Portrait of Carl-Victor Lidholm',
   },
 
   about: {

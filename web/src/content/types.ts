@@ -40,7 +40,7 @@ export interface Content {
     }
   }
 
-  hero: { greeting: string; name: string; role: string; tagline: string }
+  hero: { greeting: string; name: string; role: string; tagline: string; photoAlt: string }
 
   about: { title: string; paragraphs: string[]; facts: { label: string; value: string }[] }
 

@@ -203,7 +203,36 @@ h3 {
 
 /* ---------- Hero ---------- */
 .hero {
-  padding: 4rem 0 3rem;
+  padding: 3rem 0 3rem;
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+.hero-photo {
+  order: -1; /* photo above the text on small screens */
+  width: 9rem;
+  height: auto;
+  aspect-ratio: 5 / 6;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 color-mix(in srgb, var(--accent) 28%, transparent);
+}
+@media (min-width: 48rem) {
+  .hero {
+    padding: 4rem 0 3rem;
+    grid-template-columns: 1fr 14rem;
+    gap: 2.5rem;
+  }
+  .hero-photo {
+    order: 0;
+    width: 100%;
+    justify-self: end;
+  }
+  .hero .hero-text h1 {
+    font-size: 2.75rem; /* keeps the full name on one line next to the photo */
+  }
 }
 .hero-greeting {
   font-family: var(--font-mono);

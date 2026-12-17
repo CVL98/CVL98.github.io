@@ -119,19 +119,18 @@ export const en: Content = {
     title: 'Projects',
     items: [
       {
-        name: 'Project 1',
-        description: 'PLACEHOLDER: What the project does and which problem it solves.',
-        tags: ['C#', '.NET'],
-        links: [{ label: 'Source', url: 'https://example.com' }],
+        name: 'Automated invoice handling for Fortnox',
+        description:
+          'During my internship (LIA) at the AI company TRAI, I built a working proof of concept in Python and Django that automated invoice handling in Fortnox. The service fetched invoices as PDFs and images through the Fortnox API, read and structured their content with AI models and custom scripts, and then created the invoices in Fortnox automatically. I also handled authentication and API keys. I built the solution on my own, with AI as programming support, and presented it to the company.',
+        tags: ['Python', 'Django', 'Fortnox API', 'AI'],
+        links: [],
       },
       {
-        name: 'Project 2',
-        description: 'PLACEHOLDER: What the project does and why you chose the tech.',
-        tags: ['React', 'TypeScript'],
-        links: [
-          { label: 'Source', url: 'https://example.com' },
-          { label: 'Demo', url: 'https://example.com' },
-        ],
+        name: 'This website',
+        description:
+          'My personal portfolio, bilingual (Swedish and English) and built with React, TypeScript and Vite. It runs for free on GitHub Pages and deploys automatically with GitHub Actions. The kudos counter in the contact section is a small backend example: an API on Cloudflare Workers that stores the number in a D1 database. The site was built with AI assistance (Claude Code).',
+        tags: ['React', 'TypeScript', 'Vite', 'Cloudflare Workers', 'D1', 'GitHub Actions'],
+        links: [{ label: 'Source', url: 'https://github.com/CVL98/CVL98.github.io' }],
       },
     ],
   },

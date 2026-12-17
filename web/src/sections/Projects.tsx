@@ -16,13 +16,15 @@ export default function Projects() {
                 <li key={t}>{t}</li>
               ))}
             </ul>
-            <p className="links">
-              {p.links.map((l) => (
-                <a key={l.label} href={l.url} target="_blank" rel="noopener noreferrer">
-                  {l.label} ↗
-                </a>
-              ))}
-            </p>
+            {p.links.length > 0 && (
+              <p className="links">
+                {p.links.map((l) => (
+                  <a key={l.label} href={l.url} target="_blank" rel="noopener noreferrer">
+                    {l.label} ↗
+                  </a>
+                ))}
+              </p>
+            )}
           </article>
         ))}
       </div>

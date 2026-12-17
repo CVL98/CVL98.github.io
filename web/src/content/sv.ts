@@ -119,19 +119,18 @@ export const sv: Content = {
     title: 'Projekt',
     items: [
       {
-        name: 'Projekt 1',
-        description: 'PLATSHÅLLARE: Vad projektet gör och vilket problem det löser.',
-        tags: ['C#', '.NET'],
-        links: [{ label: 'Källkod', url: 'https://example.com' }],
+        name: 'Automatiserad fakturahantering mot Fortnox',
+        description:
+          'Under min LIA på AI-företaget TRAI byggde jag ett fungerande proof of concept i Python och Django som automatiserade fakturahanteringen i Fortnox. Tjänsten hämtade fakturor i PDF- och bildformat via Fortnox API, läste av och strukturerade innehållet med AI-modeller och egna skript, och skapade sedan fakturorna i Fortnox automatiskt. Jag hanterade även autentisering och API-nycklar. Jag byggde lösningen själv, med AI som stöd i programmeringen, och presenterade den för företaget.',
+        tags: ['Python', 'Django', 'Fortnox API', 'AI'],
+        links: [],
       },
       {
-        name: 'Projekt 2',
-        description: 'PLATSHÅLLARE: Vad projektet gör och vilken teknik du valde.',
-        tags: ['React', 'TypeScript'],
-        links: [
-          { label: 'Källkod', url: 'https://example.com' },
-          { label: 'Demo', url: 'https://example.com' },
-        ],
+        name: 'Den här webbplatsen',
+        description:
+          'Min personliga portfolio, tvåspråkig (svenska och engelska) och byggd med React, TypeScript och Vite. Den körs gratis på GitHub Pages och driftsätts automatiskt med GitHub Actions. Räknaren för kudos i kontaktavsnittet är ett litet backend-exempel: ett API i Cloudflare Workers som lagrar siffran i en D1-databas. Webbplatsen är byggd med AI som stöd (Claude Code).',
+        tags: ['React', 'TypeScript', 'Vite', 'Cloudflare Workers', 'D1', 'GitHub Actions'],
+        links: [{ label: 'Källkod', url: 'https://github.com/CVL98/CVL98.github.io' }],
       },
     ],
   },

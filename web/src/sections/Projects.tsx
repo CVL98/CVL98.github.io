@@ -1,3 +1,4 @@
+import Carousel from '../components/Carousel'
 import Section from '../components/Section'
 import { useI18n } from '../i18n'
 
@@ -6,7 +7,7 @@ export default function Projects() {
   const { projects } = content
   return (
     <Section id="projects" title={projects.title}>
-      <div className="project-grid">
+      <Carousel label={projects.title}>
         {projects.items.map((p) => (
           <article key={p.name} className="card project">
             <h3>{p.name}</h3>
@@ -27,7 +28,7 @@ export default function Projects() {
             )}
           </article>
         ))}
-      </div>
+      </Carousel>
     </Section>
   )
 }

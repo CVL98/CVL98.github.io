@@ -326,14 +326,12 @@ h3 {
   color: var(--accent);
 }
 
-.skill-groups,
-.project-grid {
+.skill-groups {
   display: grid;
   gap: 1rem;
 }
 @media (min-width: 40rem) {
-  .skill-groups,
-  .project-grid {
+  .skill-groups {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -428,6 +426,104 @@ h3 {
   cursor: default;
 }
 
+/* ---------- Carousel ---------- */
+.carousel-track {
+  position: relative; /* slide.offsetLeft is measured from here */
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+.carousel-slide {
+  flex: 0 0 100%;
+  display: flex;
+  scroll-snap-align: start;
+  opacity: 0.45;
+  transform: scale(0.97);
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+.carousel-slide.is-active {
+  opacity: 1;
+  transform: none;
+}
+.carousel-slide > .card {
+  flex: 1;
+}
+@media (min-width: 48rem) {
+  .carousel-slide {
+    flex-basis: 85%; /* the next card peeks in to hint that there is more */
+  }
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.carousel-btn {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  width: 2.75rem;
+  height: 2.75rem;
+  cursor: pointer;
+}
+.carousel-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.carousel-dots {
+  display: flex;
+  gap: 0.25rem;
+}
+.carousel-dot {
+  /* big invisible tap area, small visible dot */
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.carousel-dot::before {
+  content: '';
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: var(--border);
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+.carousel-dot:hover::before {
+  background: var(--muted);
+}
+.carousel-dot.is-active::before {
+  background: var(--accent);
+  transform: scale(1.35);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -446,5 +542,9 @@ h3 {
   }
   .cursor {
     animation: none;
+  }
+  .carousel-slide,
+  .carousel-dot::before {
+    transition: none;
   }
 }

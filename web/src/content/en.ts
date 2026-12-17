@@ -27,6 +27,12 @@ export const en: Content = {
       contact: 'Contact',
     },
     footer: 'Built with React, TypeScript and Vite.',
+    carousel: {
+      previous: 'Previous',
+      next: 'Next',
+      goTo: 'Go to {n}',
+      slideOf: '{n} of {total}',
+    },
     kudos: {
       button: 'Give kudos',
       given: 'Thanks!',

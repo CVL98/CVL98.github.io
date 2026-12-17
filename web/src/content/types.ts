@@ -26,6 +26,12 @@ export interface Content {
     switchLanguageShort: string // text shown on the button, e.g. "EN"
     nav: Record<SectionId, string>
     footer: string
+    carousel: {
+      previous: string
+      next: string
+      goTo: string // use {n} as placeholder
+      slideOf: string // use {n} and {total} as placeholders
+    }
     kudos: {
       button: string
       given: string

@@ -27,6 +27,12 @@ export const sv: Content = {
       contact: 'Kontakt',
     },
     footer: 'Byggd med React, TypeScript och Vite.',
+    carousel: {
+      previous: 'Föregående',
+      next: 'Nästa',
+      goTo: 'Gå till {n}',
+      slideOf: '{n} av {total}',
+    },
     kudos: {
       button: 'Ge kudos',
       given: 'Tack!',

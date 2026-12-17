@@ -9,7 +9,6 @@ ALLOWED_ORIGINS = "http://localhost:5173,http://127.0.0.1:5173,https://cvl98.git
 [[d1_databases]]
 binding = "DB"
 database_name = "portfolio-db"
-# Placeholder: works for local development. After `wrangler d1 create portfolio-db`
-# (needs a Cloudflare account) paste the real id here. The id is not a secret.
-database_id = "00000000-0000-0000-0000-000000000000"
+# The id is not a secret. For local development (`wrangler dev`) it is not used.
+database_id = "2925bb27-88da-4d2d-9a2c-ec89fdde59f4"
 migrations_dir = "migrations"

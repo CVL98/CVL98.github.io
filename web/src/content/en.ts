@@ -142,6 +142,7 @@ export const en: Content = {
       'Feel free to reach out if you want to talk about work or collaboration. References are available on request.',
     email: 'carlvictor.lidholm@gmail.com',
     links: [
+      { label: 'GitHub', url: 'https://github.com/CVL98' },
       {
         label: 'LinkedIn',
         url: 'https://www.linkedin.com/in/carl-victor-lidholm-77766a189',

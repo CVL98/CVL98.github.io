@@ -142,6 +142,7 @@ export const sv: Content = {
       'Hör gärna av dig om du vill prata jobb eller samarbete. Referenser lämnas på begäran.',
     email: 'carlvictor.lidholm@gmail.com',
     links: [
+      { label: 'GitHub', url: 'https://github.com/CVL98' },
       {
         label: 'LinkedIn',
         url: 'https://www.linkedin.com/in/carl-victor-lidholm-77766a189',

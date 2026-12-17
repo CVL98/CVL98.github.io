@@ -39,11 +39,19 @@ The kudos counter is the template:
 To add a whole new page section: add its id to `SectionId` and `SECTION_ORDER`, create a component in
 `web/src/sections/`, register it in `web/src/App.tsx`, and add its strings to both language files.
 
-## Deploying (not done yet; needs your OK and your accounts)
+## Deploying
 
-Frontend: GitHub Pages from a repo named `<username>.github.io`, built by `.github/workflows/deploy.yml`.
-Backend: `wrangler d1 create portfolio-db`, paste the id into `worker/wrangler.toml`, set your real
-`ALLOWED_ORIGINS`, then `npm run db:migrate:remote -w worker` and `npm run deploy -w worker`.
-Finally set the repository variable `API_URL` to the Worker's URL.
+Both parts are already live (see `CLAUDE.md` for the addresses).
+
+- **Site:** push to `main`. `.github/workflows/deploy.yml` builds `web/` and publishes it to
+  GitHub Pages (repo `CVL98/CVL98.github.io`). The Worker's address is passed to the build through
+  the repository variable `API_URL`.
+- **Worker:** not deployed by Git. Run `npx wrangler deploy` inside `worker/`. For database
+  changes add a file in `worker/migrations/`, then run
+  `npx wrangler d1 migrations apply portfolio-db --remote`.
+
+First-time setup from scratch would be `wrangler login`, `wrangler d1 create portfolio-db`
+(paste the id into `worker/wrangler.toml`), set your real `ALLOWED_ORIGINS`, migrate, deploy,
+then set `API_URL`.
 
 Nothing in this repo is secret. Never commit `.env*` files (except `.env.example`) or `.dev.vars`.
